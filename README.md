@@ -3,8 +3,7 @@
 Pagina web della Novena di Natale 2026 dell’Unità pastorale SS. Salvatore - S. Paolo di Nicosia, con riferimenti all’Enciclica "Magnifica Humanitas" di Papa Leone XIV. La novena si tiene dal 16 al 24 dicembre 2026 nella chiesa di San Francesco di Paola (sabato 19 nella chiesa di San Paolo). La pagina permette di viverla anche a casa: ogni giorno, all’ora della novena in chiesa, si scopre la parola di quel giorno.
 
 Indirizzi della pagina:
-- su GitHub Pages, dopo l’attivazione: https://ludoberi.github.io/novena-natale-2026/
-- su claude.ai: https://claude.ai/artifact/F3WetnDCxzugXVg9naHkgf
+- su GitHub Pages, dopo l’attivazione: https:/San-Francesco-Nicosia.github.io/Novena-2026/
 
 ## Indice
 
