@@ -287,7 +287,6 @@ Pulsante per tornare su:
 
 ## Cose ancora aperte
 - **Audio di «Una voce della Comunità»**: inseriti il 16 (Cristina) e il 20 (Clelia); mancano 17, 18, 19, 21, 22, 23 e 24.
-- **Per gli adolescenti e i giovani**: rivedere le domande, le parole del Tabù e le parole nascoste con i loro indizi.
 
 ## Diritti
 
