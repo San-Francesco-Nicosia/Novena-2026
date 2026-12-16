@@ -44,7 +44,7 @@ La pagina porta questo segno nelle case. In chiesa si posa la pietra e nello ste
 1. la data («I giorno - Mercoledì 16 dicembre»);
 2. una piccola pietra con la parola chiave;
 3. il titolo grande e il sottotitolo;
-4. **l’audio** della storia del giorno, registrato da qualcuno della comunità, con il pulsante play/pausa, la barra per andare avanti o indietro e la durata. Il riquadro compare solo nei giorni in cui l’audio c’è;
+4. **«Una voce della Comunità»**, l’audio registrato da qualcuno della comunità, con il pulsante play/pausa, la barra per andare avanti o indietro e la durata. Il riquadro compare solo nei giorni in cui l’audio c’è;
 5. **la Parola** del giorno, per intero;
 6. il brano della **"Magnifica Humanitas"**, sempre visibile;
 7. **la preghiera**: tre invocazioni «Vieni, Signore Gesù…» e il Padre nostro;
@@ -74,8 +74,9 @@ La pagina porta questo segno nelle case. In chiesa si posa la pietra e nello ste
 | `bambini/` | Cartella con `bambini-16.html` … `bambini-24.html`: la sezione «Per i ragazzi» di ogni giorno (vignetta, gesto, Vangelo, quiz). Si apre dentro la pagina principale. |
 | `giovani/` | Cartella con `giovani-16.html` … `giovani-24.html`: la sezione «Per gli adolescenti e i giovani» di ogni giorno (domanda, disegno, Tabù, parola nascosta). Si apre dentro la pagina principale. |
 | `grotta-stilizzata.html` | La grotta da sola, con un cursore che simula le sere dal 16 al 24 e un pulsante che mostra tutta la novena in pochi secondi. Serve per presentarla, per esempio proiettata in chiesa. |
+| `favicon.png`, `apple-touch-icon.png` | Il logo dell’Unità pastorale come icona: piccola nella scheda del browser (48×48) e grande quando si aggiunge la pagina alla schermata Home del telefono (180×180, su fondo crema). Sono collegate in tutte le pagine. |
 | `anteprima.jpg` | L’immagine che compare quando si condivide il link (vedi «L’anteprima del link»). |
-| `musica/astro-del-ciel.mp3` | Base strumentale di «Astro del ciel» (3:59). |
+| `musica/astro-del-ciel.mp3` | Base strumentale di «Astro del ciel», accorciata a 3:54: tolti i primi 2,5 secondi e gli ultimi 3, che erano silenzio, così parte subito e ricomincia senza pause. |
 | `audio/` | Cartella per gli audio dei nove giorni (`giorno-16.mp3` … `giorno-24.mp3`), da aggiungere man mano. Le istruzioni sono in `audio/LEGGIMI.md`. |
 | `README.md` | Questo documento. |
 | `.gitignore` | Esclude dal repository i file di sistema (per esempio `.DS_Store`). |
@@ -101,9 +102,14 @@ Ogni giorno si apre **all’ora della novena in chiesa di quel giorno**:
 
 Prima del 16 dicembre la pagina mostra quanti giorni mancano «all’inizio della Novena 2026» e l’elenco dei nove giorni con ora e chiesa. Se qualcuno tocca una pietra ancora chiusa compare un messaggio, per esempio «Questa parola si apre Sabato 19 dicembre alle 18:00». Se la pagina è aperta all’ora della novena, la pietra nuova si apre da sola e compare il messaggio «È stata scoperta la parola di oggi».
 
-Gli orari sono nella lista `const ORA={ … }` di `index.html`, le chiese in `const LUOGO={ … }`.
+Gli orari sono nella lista `const ORA={ … }` di `index.html`, le chiese in `const LUOGO={ … }`. I nomi delle chiese sono scritti «chiesa di S. Francesco di Paola» e «chiesa di S. Paolo», con la minuscola.
 
 L’ora è quella del telefono di chi legge. Chi cambia l’ora a mano può aprire prima i giorni: per una novena è un limite accettabile.
+
+### Presentazione e orari dal 16 dicembre
+Fino al 15 dicembre «La Novena» e «Ci incontriamo» sono aperte per intero. Dal 16 dicembre, per lasciare spazio alla parola del giorno:
+- il titolo «La Novena» diventa **«Insieme verso il Natale»**, come nella locandina, e resta la prima frase, seguita dal link sottolineato **«Scopri di più…»** che apre il resto (e poi diventa «Mostra meno»);
+- al posto di «Ci incontriamo» resta solo il pulsante **«Orari della Novena»**, che apre il titolo e l’elenco completo (e poi diventa «Nascondi gli orari»).
 
 ### L’anteprima per gli organizzatori
 Aggiungendo `#anteprima` alla fine del link compare una tendina che simula le date e permette di vedere tutti i giorni in anticipo. Con la pagina pubblica, chiunque abbia questo link può usarla.
@@ -124,7 +130,7 @@ I punti si vedono nell’intestazione di ciascun riquadro, anche prima di aprirl
 I telefoni e i browser non lasciano partire la musica appena si apre un link, quindi parte **al primo tocco sulla pagina**. Suona la base strumentale di «Astro del ciel» (cartella `musica`), che ricomincia quando finisce, al 40% del volume.
 
 In basso ci sono due pulsanti tondi:
-- **a sinistra** il pulsante della musica (altoparlante): la accende e la spegne. Se qualcuno la spegne, la pagina se lo ricorda e alla visita successiva non la fa ripartire;
+- **a sinistra** il pulsante della musica (altoparlante): la accende e la spegne. Se qualcuno la spegne, resta spenta finché la pagina rimane aperta, anche cambiando giorno o ricaricando; riaprendo il link un’altra volta, la musica riparte al primo tocco. (Prima la scelta restava salvata per sempre sul telefono, e chi l’aveva spenta una volta non la sentiva più.);
 - **a destra** il pulsante per tornare in cima alla pagina, che compare quando si scorre verso il basso.
 
 Quando si cambia app o si blocca il telefono la musica si ferma, e riprende quando si torna sulla pagina.
@@ -185,7 +191,7 @@ Cose da sapere:
 
 **La sezione dei ragazzi** è in `bambini/bambini-NN.html`. I testi si trovano nell’intestazione (titolo e frase della pietra), nel riquadro «La storia di oggi» e nel riquadro «Il Vangelo di oggi». Le domande del quiz sono nella lista `const Q=[ … ]`: per ogni domanda `src` è l’etichetta, `q` la domanda, `o` le tre risposte, `a` la posizione di quella giusta (0, 1 o 2) e `w` la spiegazione.
 
-**L’audio delle storie** va nella cartella `audio`, con il nome `giorno-16.mp3` … `giorno-24.mp3`. Non serve toccare il codice: la pagina cerca da sola il file del giorno e mostra il riquadro solo se lo trova. Se il file manca, il riquadro non si vede. Gli audio ricevuti in altri formati (per esempio .ogg o .mpeg da WhatsApp) vanno convertiti in MP3: quelli del 16 e del 20 sono stati convertiti in MP3 mono a 96 kbps, con il volume uniformato.
+**Gli audio di «Una voce della Comunità»** vanno nella cartella `audio`, con il nome `giorno-16.mp3` … `giorno-24.mp3`. Non serve toccare il codice: la pagina cerca da sola il file del giorno e mostra il riquadro solo se lo trova. Se il file manca, il riquadro non si vede. Gli audio ricevuti in altri formati (per esempio .ogg o .mpeg da WhatsApp) vanno convertiti in MP3: quelli del 16 e del 20 sono stati convertiti in MP3 mono a 96 kbps, con il volume uniformato.
 
 ## Le scelte fatte e le alternative
 
@@ -237,10 +243,16 @@ Per ogni scelta sono elencate tutte le opzioni considerate. Quella scelta è seg
 - Punti per domanda, disegno e Tabù: ✅ **10 ciascuno, per averlo fatto**. In alternativa nessun punto.
 - Punteggio: ✅ **separato** da quello del quiz dei ragazzi. In alternativa un solo punteggio.
 
+### Presentazione e orari dal 16 dicembre
+- ✅ **La prima frase con il link «Scopri di più…» e, per gli orari, solo il pulsante «Orari della Novena».** Prima versione: «Scopri di più» come pulsante e, sopra il pulsante degli orari, il titolo «Ci incontriamo» con la riga «Stasera ore…, chiesa di…». In alternativa: tutto aperto come prima del 16.
+
+### Il titolo del riquadro audio
+- ✅ **«Una voce della Comunità»**, perché a parlare è una persona della parrocchia. Prima era «La storia del giorno». Le altre proposte: «La testimonianza del giorno», oppure «Ascolta» seguito dal nome di chi parla (solo con il suo consenso).
+
 ### Musica di sottofondo
-Mentre suona la storia del giorno:
-- ✅ **la musica si mette in pausa e riparte da sola alla fine** (o quando si mette in pausa la storia o si cambia giorno). Se qualcuno aveva spento la musica, resta spenta.
-- La musica si abbassa durante la storia. Scartata: su iPhone il volume spesso non si può cambiare dalla pagina.
+Mentre suona l’audio di «Una voce della Comunità»:
+- ✅ **la musica si mette in pausa e riparte da sola alla fine** (o quando si mette in pausa l’audio o si cambia giorno). Alla fine dell’audio la musica parte anche se prima non suonava. Se qualcuno aveva spento la musica con il pulsante, resta spenta.
+- La musica si abbassa durante l’audio. Scartata: su iPhone il volume spesso non si può cambiare dalla pagina.
 - La musica si ferma e non riparte.
 
 Quando parte:
@@ -274,7 +286,7 @@ Pulsante per tornare su:
 | Gio 24 dicembre | Lc 2,8-12 (lo stesso brano della pagina dei giovani) |
 
 ## Cose ancora aperte
-- **Audio delle storie**: inseriti il 16 (Cristina) e il 20 (Clelia); mancano 17, 18, 19, 21, 22, 23 e 24.
+- **Audio di «Una voce della Comunità»**: inseriti il 16 (Cristina) e il 20 (Clelia); mancano 17, 18, 19, 21, 22, 23 e 24.
 - **Per gli adolescenti e i giovani**: rivedere le domande, le parole del Tabù e le parole nascoste con i loro indizi.
 
 ## Diritti

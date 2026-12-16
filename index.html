@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Novena di Natale 2026</title>
 <meta name="description" content="Dal 16 al 24 dicembre. Unità pastorale SS. Salvatore - S. Paolo, Nicosia. Ogni giorno si scopre una nuova parola.">
 <meta property="og:type" content="website">
@@ -88,6 +90,12 @@ h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:600;line-height:1.08;letter-
 .how h2{font-size:28px;color:#3a2450;margin-bottom:6px}
 .how p{margin:0 0 10px}
 .cal2{margin-top:22px}
+#presmore[hidden],#calist[hidden],#calh[hidden],.tonight[hidden],.morebtn[hidden],.linkbtn[hidden]{display:none}
+.linkbtn{background:none;border:0;padding:4px 0;min-height:44px;font:600 16.5px "Source Sans 3",sans-serif;color:#3a2450;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.linkbtn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.how .morebtn{margin-top:6px;background:#fffaf0;border:2px solid #3a2450;color:#3a2450}
+.tonight{font-size:17px;padding:10px 14px;border-radius:12px;background:#fffaf0;border:1px solid rgba(58,36,80,.25)}
+.tonight b{color:#3a2450}
 .cal2 ul{list-style:none;margin:0;padding:0}
 .cal2 li{display:grid;grid-template-columns:8.2em 5.6em minmax(0,1fr);gap:8px;padding:8px 0;border-top:1px solid rgba(58,36,80,.18);font-size:16px}
 .cal2 li span:first-child{font-weight:700;color:#3a2450}
@@ -115,27 +123,32 @@ h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:600;line-height:1.08;letter-
     <select id="simday"></select></div>
   </div>
   <div class="dawn">
-  <div class="how">
-    <h2>La Novena</h2>
+  <div class="how" id="pres">
+    <h2 id="presh">La Novena</h2>
     <p>Nove parole per prepararci al Natale, una per ogni giorno, per assumere quegli atteggiamenti che Gesù ci insegna facendosi uomo.</p>
+    <div id="presmore">
     <p>Ci lasciamo raggiungere da una storia, dalla Parola, da una preghiera e da un piccolo impegno da vivere in casa. Ci accompagnano alcune parole della "Magnifica Humanitas", la lettera di Papa Leone XIV sulla custodia della persona umana.</p>
     <p>C’è anche una proposta particolare per i ragazzi, gli adolescenti e i giovani, che scopriranno giorno dopo giorno.</p>
     <p>Vivere cercando, attendendo, interrogando, desiderando è il modo migliore, ma anche l’unico, per trovare Dio. Un Dio che scopriamo essere Lui a venirci incontro, a correrci dietro perché non sa stare senza di noi.</p>
     <p>Il conto alla rovescia della novena di Natale è un bell’esercizio a cui possiamo dedicarci, per scorgere la presenza di un Dio piccolo, semplice, che ci viene incontro per stare con noi.</p>
+    </div>
+    <button type="button" class="linkbtn" id="presbtn" aria-controls="presmore" aria-expanded="true" hidden>Scopri di più</button>
   </div>
-  <div class="how cal2">
-    <h2>Ci incontriamo</h2>
-    <ul>
-      <li><span>Mercoledì 16</span><span>ore 19:30</span><span>Chiesa di S. Francesco di Paola</span></li>
-      <li><span>Giovedì 17</span><span>ore 19:30</span><span>Chiesa di S. Francesco di Paola</span></li>
-      <li><span>Venerdì 18</span><span>ore 19:30</span><span>Chiesa di S. Francesco di Paola</span></li>
-      <li><span>Sabato 19</span><span>ore 18:00</span><span>Chiesa di S. Paolo</span></li>
-      <li><span>Domenica 20</span><span>ore 18:00</span><span>Chiesa di S. Francesco di Paola</span></li>
-      <li><span>Lunedì 21</span><span>ore 19:30</span><span>Chiesa di S. Francesco di Paola</span></li>
-      <li><span>Martedì 22</span><span>ore 19:30</span><span>Chiesa di S. Francesco di Paola</span></li>
-      <li><span>Mercoledì 23</span><span>ore 19:30</span><span>Chiesa di S. Francesco di Paola</span></li>
-      <li><span>Giovedì 24</span><span>ore 23:30</span><span>Chiesa di S. Francesco di Paola</span></li>
+  <div class="how cal2" id="cal">
+    <h2 id="calh">Ci incontriamo</h2>
+    <p class="tonight" id="tonight" hidden></p>
+    <ul id="calist">
+      <li><span>Mercoledì 16</span><span>ore 19:30</span><span>chiesa di S. Francesco di Paola</span></li>
+      <li><span>Giovedì 17</span><span>ore 19:30</span><span>chiesa di S. Francesco di Paola</span></li>
+      <li><span>Venerdì 18</span><span>ore 19:30</span><span>chiesa di S. Francesco di Paola</span></li>
+      <li><span>Sabato 19</span><span>ore 18:00</span><span>chiesa di S. Paolo</span></li>
+      <li><span>Domenica 20</span><span>ore 18:00</span><span>chiesa di S. Francesco di Paola</span></li>
+      <li><span>Lunedì 21</span><span>ore 19:30</span><span>chiesa di S. Francesco di Paola</span></li>
+      <li><span>Martedì 22</span><span>ore 19:30</span><span>chiesa di S. Francesco di Paola</span></li>
+      <li><span>Mercoledì 23</span><span>ore 19:30</span><span>chiesa di S. Francesco di Paola</span></li>
+      <li><span>Giovedì 24</span><span>ore 23:30</span><span>chiesa di S. Francesco di Paola</span></li>
     </ul>
+    <button type="button" class="btn morebtn" id="calbtn" aria-controls="calist" aria-expanded="true" hidden>Orari della Novena</button>
   </div>
   </div>
 </section>
@@ -202,6 +215,8 @@ details p{margin:0 0 14px;font-size:16px}
 .card.in>*{animation:rise .6s both}
 .card.in>*:nth-child(2){animation-delay:.06s}.card.in>*:nth-child(3){animation-delay:.12s}.card.in>*:nth-child(4){animation-delay:.18s}.card.in>*:nth-child(n+5){animation-delay:.24s}
 .count{font-size:clamp(64px,10vw,96px)!important;color:var(--wine);line-height:1}
+.count.oggi{font-size:clamp(40px,6vw,56px)!important}
+.count.oggi small{font-size:.5em}
 .count small{font-size:.32em;font-family:"Source Sans 3",sans-serif;font-weight:600;color:var(--ink);letter-spacing:0}
 .cal{list-style:none;padding:0;margin:20px 0 0}
 .cal li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line);align-items:baseline}
@@ -230,6 +245,7 @@ details p{margin:0 0 14px;font-size:16px}
 .foot .in{max-width:1240px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:18px}
 .foot b{color:#fff;display:block;font-family:Lora,serif;font-size:18px}
 .foot p{margin:4px 0 0}
+.foot .in{padding-bottom:76px}
 </style>
 <footer class="foot band">
   <div class="in">
@@ -309,7 +325,7 @@ const WD={16:'Mercoledì',17:'Giovedì',18:'Venerdì',19:'Sabato',20:'Domenica',
 const svg=document.getElementById('arch'),card=document.getElementById('card'),sel=document.getElementById('simday'),toast=document.getElementById('toast');
 /* ogni pietra si apre all'ora della novena in chiesa di quel giorno */
 const ORA={16:'19:30',17:'19:30',18:'19:30',19:'18:00',20:'18:00',21:'19:30',22:'19:30',23:'19:30',24:'23:30'};
-const LUOGO={16:'Chiesa di S. Francesco di Paola',17:'Chiesa di S. Francesco di Paola',18:'Chiesa di S. Francesco di Paola',19:'Chiesa di S. Paolo',20:'Chiesa di S. Francesco di Paola',21:'Chiesa di S. Francesco di Paola',22:'Chiesa di S. Francesco di Paola',23:'Chiesa di S. Francesco di Paola',24:'Chiesa di S. Francesco di Paola'};
+const LUOGO={16:'chiesa di S. Francesco di Paola',17:'chiesa di S. Francesco di Paola',18:'chiesa di S. Francesco di Paola',19:'chiesa di S. Paolo',20:'chiesa di S. Francesco di Paola',21:'chiesa di S. Francesco di Paola',22:'chiesa di S. Francesco di Paola',23:'chiesa di S. Francesco di Paola',24:'chiesa di S. Francesco di Paola'};
 const calcDay=()=>{const t=new Date(),y=t.getFullYear(),m=t.getMonth();if(y<2026||(y===2026&&m<11))return 0;if(y>2026||t.getDate()>=25)return 31;for(let n=24;n>=16;n--){const [h,mi]=ORA[n].split(':').map(Number);if(t>=new Date(2026,11,n,h,mi))return n}return 0};
 let realDay=calcDay();
 const preview=location.hash==='#anteprima';
@@ -408,8 +424,8 @@ function waiting(){
   const left=Math.max(0,Math.round((start16-t)/864e5));
   card.innerHTML=`
   <p class="date">Novena di Natale 2026</p>
-  <h2 class="count">${left===0?'Stasera':left} <small>${left===0?'alle '+ORA[16]:left===1?'giorno':'giorni'}</small></h2>
-  <p class="tag">${left===0?'si posa la prima pietra dell’arco':'all’inizio della Novena 2026'}</p>
+  <h2 class="count${left===0?' oggi':''}">${left===0?'Stasera':left} <small>${left===0?'alle '+ORA[16]:left===1?'giorno':'giorni'}</small></h2>
+  <p class="tag">${left===0?'si scopre la prima parola della novena':'all’inizio della Novena 2026'}</p>
   <ul class="cal">${D.map(d=>`<li><span class="d">${d.n} dic</span><span><b>${d.t}</b><br><span class="w">${WD[d.n]} ore ${ORA[d.n]}, ${LUOGO[d.n]}</span></span></li>`).join('')}</ul>`;
   anim();draw();
 }
@@ -434,8 +450,8 @@ function render(d){
   ${kstone(d)}
   <h2>${d.h}</h2>
   <p class="tag">${d.s}</p>
-  <div class="audio" id="storia" hidden><button class="play" id="sbtn" type="button" aria-label="Ascolta la storia del giorno"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3l12 7-12 7z"/></svg></button>
-    <div class="ainfo"><p><b>La storia del giorno</b></p><input type="range" id="sseek" min="0" max="100" step="0.1" value="0" aria-label="Posizione nell’audio"><p class="atime"><span id="scur">0:00</span> / <span id="sdur">0:00</span></p></div>
+  <div class="audio" id="storia" hidden><button class="play" id="sbtn" type="button" aria-label="Ascolta una voce della Comunità"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3l12 7-12 7z"/></svg></button>
+    <div class="ainfo"><p><b>Una voce della Comunità</b></p><input type="range" id="sseek" min="0" max="100" step="0.1" value="0" aria-label="Posizione nell’audio"><p class="atime"><span id="scur">0:00</span> / <span id="sdur">0:00</span></p></div>
     <audio id="saud" preload="metadata" src="audio/giorno-${d.n}.mp3"></audio></div>
   <section class="sec"><h3>Ascolto della Parola</h3><div class="ref">${d.ref}</div><p class="verse">${d.v}</p>
 </section>
@@ -465,7 +481,17 @@ function open(n,scroll){
   if(location.hash!=='#giorno-'+n)try{history.replaceState(null,'',(preview?'#anteprima':'#giorno-'+n))}catch(e){}
   if(scroll&&window.innerWidth<960)card.scrollIntoView({behavior:'smooth',block:'start'});
 }
+/* dal 16 dicembre la presentazione e gli orari si chiudono: restano la prima frase, la riga di stasera e i pulsanti per aprire il resto */
+function compactIntro(){
+  const on=upTo()>=16,pm=document.getElementById('presmore'),pb=document.getElementById('presbtn'),cl=document.getElementById('calist'),cb=document.getElementById('calbtn'),tn=document.getElementById('tonight');
+  pb.hidden=!on;cb.hidden=!on;pm.hidden=on;cl.hidden=on;pb.textContent='Scopri di più…';document.getElementById('presh').textContent=on?'Insieme verso il Natale':'La Novena';document.getElementById('calh').hidden=on;cb.textContent='Orari della Novena';pb.setAttribute('aria-expanded',!on);cb.setAttribute('aria-expanded',!on);
+  const t=new Date(),oggi=sim??((t.getFullYear()===2026&&t.getMonth()===11)?t.getDate():0);
+  tn.hidden=true;
+}
+document.getElementById('presbtn').addEventListener('click',e=>{const m=document.getElementById('presmore'),o=m.hidden;m.hidden=!o;e.currentTarget.textContent=o?'Mostra meno':'Scopri di più…';e.currentTarget.setAttribute('aria-expanded',o)});
+document.getElementById('calbtn').addEventListener('click',e=>{const m=document.getElementById('calist'),o=m.hidden;m.hidden=!o;document.getElementById('calh').hidden=!o;e.currentTarget.textContent=o?'Nascondi gli orari':'Orari della Novena';e.currentTarget.setAttribute('aria-expanded',o)});
 function start(){
+  compactIntro();
   const up=upTo();
   if(up<16){waiting();return}
   const h=location.hash.match(/^#giorno-(\d+)$/),want=h?+h[1]:null;
@@ -478,7 +504,7 @@ window.addEventListener('message',e=>{const f=document.getElementById('kidsframe
 start();
 setInterval(()=>{const d=calcDay();if(d!==realDay){realDay=d;if(sim==null){start();if(d>=16&&d<=24)say('È stata scoperta la parola di oggi')}}},30000);
 
-/* audio della storia del giorno: audio/giorno-NN.mp3; il riquadro compare solo se il file esiste */
+/* audio «Una voce della Comunità»: audio/giorno-NN.mp3; il riquadro compare solo se il file esiste */
 function initStory(){
   const box=document.getElementById('storia'),a=document.getElementById('saud');if(!box||!a)return;
   const b=document.getElementById('sbtn'),sk=document.getElementById('sseek'),fmt=t=>{t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')};
@@ -486,7 +512,7 @@ function initStory(){
   a.addEventListener('loadedmetadata',()=>{box.hidden=false;document.getElementById('sdur').textContent=fmt(a.duration)});
   a.addEventListener('error',()=>{box.hidden=true});
   a.addEventListener('timeupdate',()=>{document.getElementById('scur').textContent=fmt(a.currentTime);if(a.duration)sk.value=a.currentTime/a.duration*100});
-  const ui=()=>{const on=!a.paused;b.innerHTML=on?PAUSE:PLAY;b.setAttribute('aria-label',on?'Metti in pausa la storia':'Ascolta la storia del giorno')};
+  const ui=()=>{const on=!a.paused;b.innerHTML=on?PAUSE:PLAY;b.setAttribute('aria-label',on?'Metti in pausa l’audio':'Ascolta una voce della Comunità')};
   a.addEventListener('play',ui);a.addEventListener('pause',ui);a.addEventListener('ended',()=>{a.currentTime=0;ui()});
   b.addEventListener('click',()=>{if(a.paused)a.play().catch(()=>{});else a.pause()});
   sk.addEventListener('input',()=>{if(a.duration)a.currentTime=sk.value/100*a.duration});
@@ -514,11 +540,13 @@ function yesc(t){return String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;',
   const OFF='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+SP+'<path d="m23 9-6 6M17 9l6 6"/></svg>';
   let i=0,want=true,armed=true,resume=false,voce=false;
   document.addEventListener('play',e=>{if(e.target!==a&&e.target.tagName==='AUDIO'&&!a.paused){voce=true;a.pause()}},true);
-  const dopo=e=>{if(e.target!==a&&e.target.tagName==='AUDIO'&&voce){voce=false;if(want)a.play().catch(()=>{})}};
+  /* alla fine della storia la musica parte comunque, se non è stata spenta con il pulsante */
+  const dopo=e=>{if(e.target===a||e.target.tagName!=='AUDIO')return;const fine=e.type==='ended';if(!voce&&!fine)return;voce=false;if(want){disarm();play().catch(()=>{})}};
   document.addEventListener('pause',dopo,true);document.addEventListener('ended',dopo,true);
   document.addEventListener('voce-fine',()=>{if(voce){voce=false;if(want)a.play().catch(()=>{})}});
-  try{if(localStorage.getItem('novena-musica')==='off')want=false}catch(e){}
-  const store=v=>{try{localStorage.setItem('novena-musica',v)}catch(e){}};
+  /* la scelta «musica spenta» vale solo finché la pagina resta aperta (sessionStorage); si cancella la vecchia scelta salvata per sempre */
+  try{localStorage.removeItem('novena-musica');if(sessionStorage.getItem('novena-musica')==='off')want=false}catch(e){}
+  const store=v=>{try{sessionStorage.setItem('novena-musica',v)}catch(e){}};
   function ui(){const on=!a.paused;b.innerHTML=on?ON:OFF;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',on?'Spegni la musica':'Accendi la musica')}
   function play(){if(!a.getAttribute('src'))a.src=BRANI[i];a.volume=VOL;return a.play()}
   a.addEventListener('ended',()=>{i=(i+1)%BRANI.length;a.src=BRANI[i];a.volume=VOL;a.play().catch(()=>{})});
