@@ -269,7 +269,7 @@ Pulsante per tornare su:
 - **Titoli e sottotitoli**: sussidio dei giovani, con le modifiche di Ludovica indicate sopra.
 - **Preghiere**: invocazioni del sussidio dei giovani, riviste e riscritte da Ludovica.
 - **Presentazione**: scritta da Ludovica.
-- **Riquadro per gli adolescenti e i giovani** (domande, parole vietate del Tabù, parole nascoste e indizi): scritti da Claude, da rivedere.
+- **Riquadro per gli adolescenti e i giovani**: domande, parole vietate del Tabù e parole nascoste scritte da Claude e riviste da Ludovica il 15 dicembre (domande del 20 e del 23 riscritte); gli indizi della parola nascosta sono di Ludovica.
 - **Titoli, frasi delle pietre, parole e gesti della sezione ragazzi**: sussidio dei ragazzi «In Gesù Cristo, una meravigliosa umanità».
 - **Vangeli** (sezione ragazzi), controllati sul calendario liturgico 2026:
 
